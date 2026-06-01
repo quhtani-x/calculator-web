@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<!-- simple calculator, just html css and js, no libraries -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calc">
+    <!-- this is the screen at the top -->
+    <div id="screen" class="screen">0</div>
+
+    <div class="buttons">
+      <button class="op" data-clear>C</button>
+      <button class="op" data-del>←</button>
+      <button class="op" data-op="/">÷</button>
+      <button class="op" data-op="*">×</button>
+
+      <button data-num>7</button>
+      <button data-num>8</button>
+      <button data-num>9</button>
+      <button class="op" data-op="-">−</button>
+
+      <button data-num>4</button>
+      <button data-num>5</button>
+      <button data-num>6</button>
+      <button class="op" data-op="+">+</button>
+
+      <button data-num>1</button>
+      <button data-num>2</button>
+      <button data-num>3</button>
+      <button class="equals" data-equals>=</button>
+
+      <button data-num class="zero">0</button>
+      <button data-num>.</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

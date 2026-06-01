@@ -1,0 +1,54 @@
+/* dark calculator look */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #1e1e2e;
+  font-family: system-ui, sans-serif;
+}
+
+.calc {
+  background: #2a2a3c;
+  padding: 20px;
+  border-radius: 16px;
+  width: 300px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* the screen showing the number */
+.screen {
+  background: #11111b;
+  color: #fff;
+  font-size: 2.2rem;
+  text-align: right;
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  min-height: 70px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 18px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  background: #45475a;
+  color: #fff;
+  cursor: pointer;
+}
+button:hover { background: #585b70; }
+
+.op { background: #6c5ce7; }
+.equals { background: #00b894; grid-row: span 2; }
+/* the zero button is wider */
+.zero { grid-column: span 2; }
